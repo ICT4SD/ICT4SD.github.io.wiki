@@ -1,6 +1,3 @@
-#ICT4SD Kick-off Meeting at
-##Fordham University Center for Digital Transformation
-
 ###Programme
 
 4:00 p.m.	
